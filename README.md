@@ -11,7 +11,8 @@ Pratinjau dibuat dari kontur PCB, bukaan solder mask atas, lubang bor, dan silks
 - [ADMIRAL-GERBER.zip](ADMIRAL-GERBER.zip) — paket untuk fabrikasi PCB.
 - [Folder ADMIRAL](ADMIRAL/) — berkas Gerber terpisah yang mencakup dua lapisan tembaga, solder mask dan pasta solder atas serta bawah, silkscreen atas, kontur PCB, data bor, dan Gerber Job.
 - [KOMPONEN.txt](KOMPONEN.txt) — daftar komponen dan keterangan penggunaan ulang kapasitor.
-- [EDM-040-J100-PANASONIC.BIN](EDM-040-J100-PANASONIC.BIN) dan [EDM-051-J104-PANASONIC.BIN](EDM-051-J104-PANASONIC.BIN) — berkas biner sesuai identitas papan yang tercantum pada nama berkas.
+- [Panduan pemasangan ADMIRAL](PANDUAN-PEMASANGAN.md) — pemilihan NOR, pemasangan adaptor, dan pengujian.
+- [Unduh NOR EDM-040 / J100](https://raw.githubusercontent.com/enggaps/ADMIRAL-PS5/refs/heads/main/EDM-040-J100-PANASONIC.BIN) dan [Unduh NOR EDM-051 / J104](https://raw.githubusercontent.com/enggaps/ADMIRAL-PS5/refs/heads/main/EDM-051-J104-PANASONIC.BIN).
 
 Untuk memeriksa PCB di KiCad, buka **Gerber Viewer → File → Open Gerber Plot File(s)…**, lalu pilih semua berkas `.gbr` di folder `ADMIRAL`. Sertakan `ADMIRAL-PTH-drl.gbr` untuk menampilkan lubang bor.
 
