@@ -1,0 +1,4 @@
+Komponen untuk mod ADMIRAL pada PlayStation 5
+
+- Kapasitor: gunakan kembali kapasitor yang dilepas dari papan saat pemasangan mod.
+- Regulator tegangan 1,8 V: AP2112K-1.8V.
